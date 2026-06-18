@@ -1,0 +1,25 @@
+{
+  "name": "jsaqa-homeworks2",
+  "version": "1.0.0",
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "github.com/GateOfFate/jsaqa-homeworks2"
+  },
+  "license": "ISC",
+  "author": "GateOfFate",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "add": "^2.0.6",
+    "eslint": "^8.57.1",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.6.0",
+    "prettier": "^3.8.4",
+    "prettier-eslint": "^16.4.2"
+  }
+}
